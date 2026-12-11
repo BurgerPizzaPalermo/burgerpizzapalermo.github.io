@@ -1,11 +1,11 @@
-﻿Nome;Descrizione;Prezzo;Immagine
-Classico;Pomodoro San Marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto;7.5;
-Priolino;Pomodoro San Marzano D.O.P., mozzarella fior di latte, bacon, melenzane fritte, mascarpone ai funghi porcini, gorgonzola, grana;10.0;
-Appetitoso;Mozzarella fior di latte, friarielli, salsiccia, salame piccante, gorgonzola, emmental;10.0;
-Goloso;Mozzarella fior di latte, speck, scamorza affumicata, patatine fritte, salsa rosa;10.0;
-Sempliciotto;Mozzarella fior di latte, bacon, funghi, grana;8.5;
-Parigino;Mozzarella fior di latte, friarielli, scamorza affumicata, rucola, speck, pomodorini, bufala stracciata, grana;11.0;
-Fagottino;Mozzarella fior di latte, funghi, salsiccia, scamorza affumicata, fonduta di formaggi;10.0;
-Pizza cannolo;Mozzarella fior di latte, mortadella, bufala stracciata, pesto di pistacchio, rucola, prosciutto crudo di Parma, scaglie di grana;12.5;
-Panino greco;Mozzarella fior di latte, prosciutto cotto scelto, salame piccante, gorgonzola, melenzane fritte;8.5;
-Parigino aruso;Mozzarella fior di latte, bacon, salame piccante, peperoni, gorgonzola e grana;13;parigino_aruso.webp
+Nome;Descrizione;Prezzo;Immagine
+Classico;Pomodoro San Marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto;8.0;
+Priolino;Pomodoro San Marzano D.O.P., mozzarella fior di latte, bacon, melanzane fritte, funghi porcini, gorgonzola, grana;10.5;
+Appetitoso;Mozzarella fior di latte, friarielli, salsiccia, salame piccante, gorgonzola, emmental;10.5;
+Goloso;Mozzarella fior di latte, speck, scamorza affumicata, patatine fritte, salsa rosa;10.5;
+Sempiciotto;Mozzarella fior di latte, bacon, funghi, grana;9.0;
+Parigino;Mozzarella fior di latte, friarielli, scamorza affumicata, rucola, speck, pomodorini, bufala stracciata, grana;12.0;
+Fagottino;Mozzarella fior di latte, funghi, salsiccia, scamorza affumicata, fonduta di formaggi;11.0;
+Pizza Cannolo;Mozzarella fior di latte, mortadella, bufala stracciata, pesto di pistacchio, rucola, prosciutto crudo di Parma, scaglie di grana;13.0;
+Panino Greco;Mozzarella fior di latte, prosciutto cotto scelto, salame piccante, gorgonzola, melanzane fritte;9.5;
+Calzone Aruso;Mozzarella, salsiccia, gorgonzola, peperoni, grana e fonduta di formaggi in uscita;12.0;

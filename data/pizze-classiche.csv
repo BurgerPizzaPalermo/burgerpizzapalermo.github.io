@@ -1,22 +1,22 @@
-﻿Nome;Descrizione;Prezzo;Immagine
-Biancaneve;Mozzarella fior di latte;6.0;
-Napoli;Pomodoro san marzano D.O.P., acciughe, olio evo, basilico;6.5;
-Margherita;Pomodoro san marzano D.O.P., mozzarella fior di latte, olio evo, basilico;6.0;margherita.webp
-Marinara;Pomodoro san marzano D.O.P., acciughe, aglio, origano, olio evo;6.0;
-Romana;Pomodoro san marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto;7.5;romana.webp
-4 Gusti;Pomodoro san marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto, carciofi, olive, wurstel, olio evo;8.5;
-Capricciosa;Pomodoro san marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto, carciofi, funghi, salame piccante, olive, wurstel, olio evo;9.0;capricciosa.webp
-Diavola;Pomodoro san marzano D.O.P., mozzarella fior di latte, salame piccante, cipolla rossa, olive, olio al peperoncino;8.0;
-Sfiziosa;Pomodoro san marzano D.O.P., mozzarella fior di latte, bacon, salame piccante, salsiccia, emmental;9.0;sfiziosa.webp
-Parmigiana;Pomodoro san marzano D.O.P., mozzarella fior di latte, melenzane fritte, grana, basilico, olio evo;8.0;parmigiana.webp
-4 Formaggi;Mozzarella fior di latte, gorgonzola, emmental, grana;8.0;
-Tonnara;Pomodoro san marzano D.O.P., mozzarella fior di latte, tonno, olive, cipolla rossa, origano;8.0;
-La sicula;Pomodoro a fette, mozzarella fior di latte, cipolla, acciughe, pangrattato, caciocavallo, origano, olio evo;7.0;
-La parma;Pomodoro san marzano D.O.P., mozzarella fior di latte, rucola, prosciutto crudo parma, grana, olio evo;10.0;
-American chips;Mozzarella fior di latte, bacon croccante, cheddar, patatine fritte, salsa bbq;8.0;american_chips.webp
-Chicken pizza;Mozzarella fior di latte, emmental, birbe di pollo, patatine fritte, salsa bbq;8.5;
-Salsiccia e friarielli;Mozzarella fior di latte, salsiccia, friarielli, provolone affumicato;8.5;
-Vegetariana;Pomodoro san marzano D.O.P., mozzarella fior di latte, carciofi, pomodorini, zucchine, pesto di rucola;9.0;
-La nazareno;Mozzarella fior di latte, prosciutto cotto scelto, salame piccante, gorgonzola, melenzane fritte;9.0;
-Schiacciata;Mozzarella fior di latte, pomodoro a fette, prosciutto cotto scelto, olio evo;7.0;
-Porchettona;Mozzarella fior di latte, porchetta artigianale, patate fresche, cipolla caramellata, emmental, salsa yogurt;10.0;
+Nome;Descrizione;Prezzo;Immagine
+Biancaneve;Mozzarella fior di latte;6.5;
+Napoli;Pomodoro San Marzano D.O.P., mozzarella fior di latte, acciughe, olio evo, basilico, origano;7.0;
+Margherita;Pomodoro San Marzano D.O.P., mozzarella fior di latte, olio evo, basilico;6.5;margherita.webp
+Marinara;Pomodoro San Marzano D.O.P., acciughe, aglio, origano, olio evo;6.5;
+Romana;Pomodoro San Marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto;8.0;romana.webp
+4 Gusti;Pomodoro San Marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto, carciofi, olive, wurstel, olio evo;9.0;
+Capricciosa;Pomodoro San Marzano D.O.P., mozzarella fior di latte, prosciutto cotto scelto, carciofi, funghi, salame piccante, olive, wurstel, olio evo;10.0;capricciosa.webp
+Diavola;Pomodoro San Marzano D.O.P., mozzarella fior di latte, salame piccante, cipolla rossa, olive, olio al peperoncino;8.5;
+Sfiziosa;Pomodoro San Marzano D.O.P., mozzarella fior di latte, bacon, salame piccante, salsiccia, emmental;9.5;
+Parmigiana;Pomodoro San Marzano D.O.P., mozzarella fior di latte, melanzane fritte, grana, basilico, olio evo;8.5;parmigiana.webp
+4 Formaggi;Mozzarella fior di latte, gorgonzola, emmental, grana;8.5;
+Tonnara;Pomodoro San Marzano D.O.P., mozzarella fior di latte, tonno, olive, cipolla rossa;8.5;
+La Sicula;Pomodoro a fette, mozzarella fior di latte, cipolla, acciughe, pangrattato, caciocavallo, origano, olio evo;7.5;
+La Parma;Pomodoro San Marzano D.O.P., mozzarella fior di latte, rucola, prosciutto crudo di Parma, grana, olio evo;11.0;
+American Chips;Mozzarella fior di latte, bacon croccante, cheddar, patatine fritte, salsa BBQ;8.5;american_chips.webp
+Chicken Pizza;Mozzarella fior di latte, emmental, birbe di pollo, patatine fritte, salsa BBQ;9.0;
+Salsiccia & Friarielli;Mozzarella fior di latte, salsiccia, friarielli, provolone affumicato;9.0;
+Vegetariana;Pomodoro San Marzano D.O.P., mozzarella fior di latte, carciofi, pomodorini, zucchine, pesto di rucola;9.5;
+Schiacciata;Pomodoro a fette, mozzarella fior di latte, prosciutto cotto scelto, olio evo;7.5;
+La Nazareno;Mozzarella fior di latte, prosciutto cotto scelto, salame piccante, gorgonzola, melanzane fritte;9.5;
+Porchettona;Mozzarella fior di latte, porchetta artigianale, patate fresche, cipolla caramellata, emmental, salsa yogurt;11.0;

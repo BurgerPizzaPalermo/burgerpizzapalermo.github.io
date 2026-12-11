@@ -1,6 +1,7 @@
-﻿Nome;Descrizione;Prezzo;Immagine
-Tortino cuore caldo;Dolce dal cuore morbido e fondente, servito caldo;6.0;tortino_cuore_caldo.webp
-Zeppola; Soffice dorata, farcita con cremosa nutella. Granella di pistacchio ;1.5;zeppola.webp
-Flauto ;Pasta soffice farcita con nutella e ricoperta da croccante granella di pistacchio;8.0;flauto.webp
-Parfait di mandorle;Semifreddo cremoso a base di mandorle, morbido e vellutato, servito con colata di cioccolato;6.0;
-Cannolo;Croccante e unico. Classico cannolo siciliano 2pz (Gluten Free);4.0;cannolo.webp
+Nome;Descrizione;Prezzo;Immagine
+Parfait di Mandorle;Semifreddo della tradizione siciliana con mandorle pralinate, croccante e cioccolato fondente;6.0;
+Tortino Cuore Caldo;Un'esplosione di cioccolato fondente cremoso in un guscio morbido;6.0;tortino_cuore_caldo.webp
+Zeppola Ripiena di Nutella;Zeppola ripiena di Nutella, 1 pezzo;2.0;zeppola.webp
+Flauto Nutella;Flauto ripieno di Nutella con granella di pistacchio;10.0;flauto.webp
+Cannolicchio Siciliano;2 pezzi;3.0;cannolo.webp
+Cannolicchio Siciliano Senza Glutine;2 pezzi;4.0;cannolo.webp
